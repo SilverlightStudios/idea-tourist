@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "packageManager": "npm",
+  "targets": {
+    "web": {
+      "approved": true,
+      "delivery": "session",
+      "installCommand": "npm ci",
+      "command": "npm run start -- --hostname 0.0.0.0 --port 3000",
+      "cwd": "."
+    }
+  }
+}
