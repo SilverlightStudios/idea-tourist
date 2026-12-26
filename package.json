@@ -6,7 +6,7 @@
     "build": "next build",
     "postinstall": "prisma generate",
     "lint": "eslint .",
-    "typecheck": "next typegen && tsc --noEmit",
+    "typecheck": "SKIP_ENV_VALIDATION=1 next typegen && tsc --noEmit",
     "start": "next dev"
   },
   "dependencies": {
