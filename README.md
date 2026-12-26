@@ -10,6 +10,6 @@ That's what this was going to fix. You and your friends would drop ideas in as t
 
 It's an idea with an empty house built for it. The project was set up over one day in March 2023, and then it stopped. None of the idea part is built yet: you can't add one, save one or pick one. All it shows today is the welcome page that came with the starter kit:
 
-![The starter kit's own welcome page: a purple screen with two help links and a sign-in button, and nothing about ideas](start-page.png)
+![The starter kit's own welcome page: a purple screen with two help links and a sign-in button, and nothing about ideas](https://github.com/user-attachments/assets/7551b88a-89d3-435e-aa1b-795fcc339f36)
 
 It still starts up, so if the idea ever calls again, there's somewhere to begin.
