@@ -1,13 +1,15 @@
 import styles from "../../pages/index.module.css";
+import { useQuery } from "@tanstack/react-query";
 import { type NextPage } from "next";
 import Head from "next/head";
 import Link from "next/link";
 import { signIn, signOut, useSession } from "next-auth/react";
 
-import { api } from "ideas/utils/api";
+import { useTRPC } from "ideas/utils/api";
 
 export const Home: NextPage = () => {
-  const hello = api.example.hello.useQuery({ text: "from tRPC" });
+  const trpc = useTRPC();
+  const hello = useQuery(trpc.example.hello.queryOptions({ text: "from tRPC" }));
 
   return (
     <>
@@ -60,11 +62,14 @@ export const Home: NextPage = () => {
 export default Home;
 
 const AuthShowcase: React.FC = () => {
+  const trpc = useTRPC();
   const { data: sessionData } = useSession();
 
-  const { data: secretMessage } = api.example.getSecretMessage.useQuery(
-    undefined, // no input
-    { enabled: sessionData?.user !== undefined },
+  const { data: secretMessage } = useQuery(
+    trpc.example.getSecretMessage.queryOptions(
+      undefined, // no input
+      { enabled: sessionData?.user !== undefined },
+    ),
   );
 
   return (
